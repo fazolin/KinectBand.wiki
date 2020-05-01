@@ -1,6 +1,6 @@
 Vou juntar aqui o que considero como estrutra básica para o desenvolvimento
 
-##Requisitos
+## Requisitos
 2 ou mais clientes enviando pointcloud para um servidor que unifica esses dados e renderiza (server ou local?) uma cena virtual
 
 ## Referências
