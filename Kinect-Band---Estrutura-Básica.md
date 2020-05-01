@@ -11,5 +11,7 @@ Vou juntar aqui o que considero como estrutra básica para o desenvolvimento
 ## Diagrama
 
 kinect>>>local>>>server>>>local
+
 kinect>>>local>>>ˆ
+
 kinect>>>local>>>ˆ
